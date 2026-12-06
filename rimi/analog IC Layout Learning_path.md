@@ -1,4 +1,4 @@
-## Domain 3: Analog Layout Design
+## Analog IC Layout Design
 
 | Stage | Topic | Focus Areas |
 |-------|-------|-------------|
